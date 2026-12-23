@@ -1,0 +1,22 @@
+Enter a paragraph: Python is fun. Madam studies Python!
+Enter a candidate password: Shiwank@2026
+
+--- TEXT FORENSICS REPORT ---
+Word count: 6
+Sentence count: 2
+Uppercase: 3
+Lowercase: 26
+Digits: 0
+Special symbols: 2
+Spaces: 5
+Palindrome words: ['Madam']
+Reversed words: ['nohtyP', 'si', 'nuf', 'madaM', 'seiduts', 'nohtyP']
+Masked preview: Python is fun. Madam studies Python!
+
+--- PASSWORD AUDIT ---
+At least 10 characters: PASS
+Mixed uppercase and lowercase: PASS
+Contains a digit: PASS
+Contains a symbol: PASS
+No spaces: PASS
+Password strength: 5/5

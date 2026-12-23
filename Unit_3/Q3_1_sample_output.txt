@@ -1,0 +1,5 @@
+Aman | A/C: 123456 | Balance: Rs.4500.00
+Neha | A/C: 654321 | Balance: Rs.3000.00
+Total accounts: 2
+Updated interest rate: 5.0 %
+Aman transaction history: ['Deposited Rs.1000.00', 'Withdrew Rs.500.00', 'Withdrew Rs.1000.00', 'Transferred Rs.1000.00 to Neha']

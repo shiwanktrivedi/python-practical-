@@ -1,0 +1,18 @@
+1.Add 2.Subtract 3.Multiply 4.Divide 5.Power 6.Sqrt 7.Log 8.Sin 0.Exit
+Choose operation: 1
+Enter first value: 12
+Enter second value: 8
+Result: 20.0
+Audit: operation attempt completed.
+
+Choose operation: 6
+Enter first value: 25
+Result: 5.0
+Audit: operation attempt completed.
+
+Choose operation: 0
+Calculator closed.
+
+Valid calculation history:
+('1', 12.0, 8.0, 20.0)
+('6', 25.0, None, 5.0)

@@ -1,0 +1,13 @@
+Original rows: 17
+Rows after removing duplicates: 15
+
+Cleaned data (first 5 rows):
+ Order_ID       Date Region    Category Product  Units_Sold  Unit_Price  Total_Sales
+     1001 2026-12-01  North Electronics   Phone         2.0     15000.0      30000.0
+     1002 2026-12-02  South    Clothing   Shirt         3.0       800.0       2400.0
+     1003 2026-12-03   East        Food    Rice         5.0        60.0        300.0
+     1004 2026-12-04   West Electronics  Laptop         1.0     55000.0      55000.0
+     1005 2026-12-05  North    Clothing   Jeans         2.0      1200.0       2400.0
+
+Region and category summaries are calculated from the cleaned 15-row DataFrame.
+The program also prints describe(), loc and iloc examples.

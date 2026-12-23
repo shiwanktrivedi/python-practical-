@@ -1,0 +1,16 @@
+Subject averages:
+Python     76.45
+Maths      77.25
+DBMS       78.40
+Java       77.45
+English    80.05
+
+Grade distribution:
+Grade
+F     0
+D     0
+C     1
+B     3
+A    16
+
+Charts saved: subject_averages.png, grade_distribution.png, percentage_histogram.png

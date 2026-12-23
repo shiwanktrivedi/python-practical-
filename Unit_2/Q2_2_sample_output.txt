@@ -1,0 +1,10 @@
+FACTORIAL (5): 120
+FIBONACCI: [0, 1, 1, 2, 3, 5, 8]
+RECURSIVE SUM: 18
+SEARCH 8 INDEX: 2
+Default/keyword argument demo: Python
+Original list: [4, -2, 8, 3, -1, 6]
+Non-negative values: [4, 8, 3, 6]
+Even values: [4, 8, 6]
+After 10% discount: [3.6, 7.2, 5.4]
+Operations executed: 1

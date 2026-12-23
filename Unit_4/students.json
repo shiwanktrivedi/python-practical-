@@ -1,0 +1,80 @@
+{
+    "summary": {
+        "CSE": {
+            "mean": 81.25,
+            "min": 67,
+            "max": 91,
+            "count": 4
+        },
+        "ECE": {
+            "mean": 65.33,
+            "min": 43,
+            "max": 81,
+            "count": 3
+        },
+        "ME": {
+            "mean": 41.67,
+            "min": 32,
+            "max": 55,
+            "count": 3
+        }
+    },
+    "qualified_students": [
+        {
+            "ID": 1,
+            "Name": "Asha",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Ravi",
+            "Branch": "ECE",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Neha",
+            "Branch": "CSE",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Isha",
+            "Branch": "ECE",
+            "Score": 81,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Karan",
+            "Branch": "CSE",
+            "Score": 67,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Pooja",
+            "Branch": "ME",
+            "Score": 55,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Dev",
+            "Branch": "ECE",
+            "Score": 43,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Maya",
+            "Branch": "CSE",
+            "Score": 79,
+            "Status": "Pass"
+        }
+    ]
+}

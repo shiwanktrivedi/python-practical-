@@ -1,0 +1,4 @@
+Total records: 10
+Qualified records (score >= 40): 8
+Branch summary: {'CSE': {'mean': 81.25, 'min': 67, 'max': 91, 'count': 4}, 'ECE': {'mean': 65.33, 'min': 43, 'max': 81, 'count': 3}, 'ME': {'mean': 41.67, 'min': 32, 'max': 55, 'count': 3}}
+Exported: students.json, students.xml, students.html

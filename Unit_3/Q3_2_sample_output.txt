@@ -1,0 +1,5 @@
+--- MONTHLY PAYROLL ---
+E101 | Riya | IT | Salary: Rs.41000.00
+E102 | Kabir | Support | Salary: Rs.12000.00
+E103 | Meera | IT | Salary: Rs.9000.00
+Total monthly expenditure: Rs.62000.00
